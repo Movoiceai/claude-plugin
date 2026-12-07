@@ -1,8 +1,8 @@
 {
   "name": "movoice-ai",
   "displayName": "Movoice AI",
-  "version": "1.0.0",
-  "description": "Create AI phone agents, place and review calls, read transcripts, and manage contacts and bookings in Movoice AI from Claude.",
+  "version": "1.0.1",
+  "description": "Create AI phone agents, place and review calls, read transcripts, and manage contacts and bookings in Movoice AI from Claude. Every call opens with the AI saying it is an AI, and says when the call is recorded.",
   "author": {
     "name": "Movoice AI",
     "email": "care@movoice.ai",
