@@ -4,8 +4,9 @@ Use Movoice AI from Claude: create AI phone agents, place and review calls, read
 
 ## What the person on the call hears
 
-- **Every call opens with the AI saying it is an AI.** The person first hears that they are speaking with an AI assistant (for example "You're speaking with an AI assistant", before the business's own greeting), in the agent's language. Movoice adds this to every call; it cannot be switched off.
-- **Recording is always told.** If the business records calls, the same opening says so ("This is an AI-powered call, and it may be recorded"), or, when the business has chosen "ask first", the AI asks the person before recording.
+- **Outside India, every call opens with the AI saying it is an AI.** The person first hears that they are speaking with an AI assistant (for example "You're speaking with an AI assistant", before the business's own greeting), in the agent's language. On these numbers Movoice adds this to every call, and it cannot be switched off.
+- **Outside India, recording is told.** If the business records calls, the same opening says so ("This is an AI-powered call, and it may be recorded"). When the business has chosen "ask first", the AI asks the person before recording.
+- **On an Indian (+91) business number, the business decides.** That number has two switches, "Tell callers it's an AI" and "Tell callers it's recorded". Both start off, and the business turns each one on in Movoice.
 - Recordings and transcripts stay in the business's own Movoice account.
 
 ## Install (Claude Code)

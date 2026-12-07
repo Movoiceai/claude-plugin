@@ -1,8 +1,8 @@
 {
   "name": "movoice-ai",
   "displayName": "Movoice AI",
-  "version": "1.0.2",
-  "description": "Create AI phone agents, place and review calls, read transcripts, and manage contacts and bookings in Movoice AI from Claude. Every call opens with the AI saying it is an AI, and says when the call is recorded.",
+  "version": "1.0.3",
+  "description": "Create AI phone agents, place and review calls, read transcripts, and manage contacts and bookings in Movoice AI from Claude. Outside India every call opens with the AI saying it is an AI and says when it is recorded; on Indian numbers the business switches these lines on.",
   "author": {
     "name": "Movoice AI",
     "email": "care@movoice.ai",
