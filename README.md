@@ -26,7 +26,7 @@ It runs no scripts and no hooks, installs no packages, and sends nothing anywher
 
 ## What Movoice receives
 
-The requests Claude makes on your behalf (for example "list my agents" or "call +91… with agent X"). Calls and messages use your Movoice balance and follow your plan, your key's permissions and India's calling rules. Privacy policy: https://movoice.ai/privacy-policy · Terms: https://movoice.ai/terms-of-service · Support: care@movoice.ai
+The requests Claude makes on your behalf (for example "list my agents" or "call +91… with agent X"). Calls and messages use your Movoice balance and follow your plan, your key's permissions and India's calling rules. Privacy policy: https://app.movoice.ai/privacy-policy · Terms: https://app.movoice.ai/terms-of-service · Support: care@movoice.ai
 
 ## Requirements
 
